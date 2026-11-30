@@ -22,6 +22,10 @@
   },
   "news": [
     {
+      "date": "2027",
+      "text": "Our paper \"Symbolic control for 7-DOF manipulators with unknown dynamics\" has been accepted at Nonlinear Analysis: Hybrid Systems."
+    },
+    {
       "date": "Nov 2026",
       "text": "Paper \"Transferring Controller...\" by Sangeerth P, Bhabani Shankar Dey, and Pushpak Jagtap accepted in IEEE RA-L.",
       "url": "https://www.linkedin.com/posts/formal-control-and-autonomous-systems-lab_robotics-sim2real-controltheory-activity-7523628518065266689-eGGe"
