@@ -1,10 +1,10 @@
 {
  "source": "Google Scholar (via SerpAPI)",
  "scholar_id": "Szd98jUAAAAJ",
- "updated": "2026-11-30T11:47:01Z",
+ "updated": "2026-12-04T03:18:52Z",
  "profile": {
   "name": "Pushpak Jagtap",
-  "citations": 1718,
+  "citations": 1720,
   "h_index": 22,
   "i10_index": 41
  },
@@ -478,7 +478,7 @@
    "authors": "R Das, A Basu, P Jagtap",
    "venue": "IEEE Transactions on Automatic Control, 2025",
    "year": 2025,
-   "citations": 24,
+   "citations": 23,
    "id": "J_g5lzvAfSwC"
   },
   {
@@ -590,7 +590,7 @@
    "authors": "M Tayal, H Zhang, P Jagtap, A Clark, S Kolathaya",
    "venue": "2024 IEEE 63rd Conference on Decision and Control (CDC), 4098-4104, 2024",
    "year": 2024,
-   "citations": 42,
+   "citations": 43,
    "id": "k_IJM867U9cC"
   },
   {
@@ -598,7 +598,7 @@
    "authors": "PK Mishra, P Jagtap",
    "venue": "IEEE Transactions on Automatic Control 70 (5), 3417-3424, 2024",
    "year": 2024,
-   "citations": 12,
+   "citations": 13,
    "id": "hFOr9nPyWt4C"
   },
   {
@@ -870,7 +870,7 @@
    "authors": "P Jagtap, S Soudjani, M Zamani",
    "venue": "IEEE Transactions on Automatic Control 66 (7), 3097-3110, 2020",
    "year": 2020,
-   "citations": 228,
+   "citations": 229,
    "id": "5nxA0vEk-isC"
   },
   {
