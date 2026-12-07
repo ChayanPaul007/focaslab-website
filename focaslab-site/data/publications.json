@@ -1,10 +1,10 @@
 {
  "source": "Google Scholar (via SerpAPI)",
  "scholar_id": "Szd98jUAAAAJ",
- "updated": "2026-12-04T03:18:52Z",
+ "updated": "2026-12-07T11:43:29Z",
  "profile": {
   "name": "Pushpak Jagtap",
-  "citations": 1720,
+  "citations": 1733,
   "h_index": 22,
   "i10_index": 41
  },
@@ -70,7 +70,7 @@
    "authors": "H Zhang, M Tayal, J Cox, P Jagtap, S Kolathaya, A Clark",
    "venue": "IEEE Transactions on Automatic Control, 2026",
    "year": 2026,
-   "citations": 8,
+   "citations": 9,
    "id": "rO6llkc54NcC"
   },
   {
@@ -230,7 +230,7 @@
    "authors": "M Tayal, BG Goswami, K Rajgopal, R Singh, MT Rao, J Keshavan, ...",
    "venue": "IEEE Transactions on Control Systems Technology, 2026",
    "year": 2026,
-   "citations": 39,
+   "citations": 40,
    "id": "isC4tDSrTZIC"
   },
   {
@@ -326,7 +326,7 @@
    "authors": "A Basu, R Das, P Jagtap",
    "venue": "arXiv preprint arXiv:2512.08248, 2025",
    "year": 2025,
-   "citations": 0,
+   "citations": 1,
    "id": "KxtntwgDAa4C"
   },
   {
@@ -342,7 +342,7 @@
    "authors": "N Monir, YAIT Si, R Das, P Jagtap, A Saoud, S Soudjani",
    "venue": "2025 IEEE 64th Conference on Decision and Control (CDC), 8122-8129, 2025",
    "year": 2025,
-   "citations": 5,
+   "citations": 6,
    "id": "cFHS6HbyZ2cC"
   },
   {
@@ -430,7 +430,7 @@
    "authors": "MS Juvvi, TD Kurne, S Kolathaya, P Jagtap",
    "venue": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems …, 2025",
    "year": 2025,
-   "citations": 3,
+   "citations": 4,
    "id": "fPk4N6BV_jEC"
   },
   {
@@ -478,7 +478,7 @@
    "authors": "R Das, A Basu, P Jagtap",
    "venue": "IEEE Transactions on Automatic Control, 2025",
    "year": 2025,
-   "citations": 23,
+   "citations": 24,
    "id": "J_g5lzvAfSwC"
   },
   {
@@ -542,7 +542,7 @@
    "authors": "R Das, S Choudhury, P Jagtap",
    "venue": "IEEE Control Systems Letters 9, 1562-1567, 2025",
    "year": 2025,
-   "citations": 15,
+   "citations": 16,
    "id": "ZHo1McVdvXMC"
   },
   {
@@ -558,7 +558,7 @@
    "authors": "M Tayal, A Singh, P Jagtap, S Kolathaya",
    "venue": "arXiv preprint arXiv:2503.17395, 2025",
    "year": 2025,
-   "citations": 21,
+   "citations": 22,
    "id": "HoB7MX3m0LUC"
   },
   {
@@ -574,7 +574,7 @@
    "authors": "A Basu, BS Dey, P Jagtap",
    "venue": "arXiv preprint arXiv:2503.04129, 2025",
    "year": 2025,
-   "citations": 4,
+   "citations": 5,
    "id": "2P1L_qKh6hAC"
   },
   {
@@ -590,7 +590,7 @@
    "authors": "M Tayal, H Zhang, P Jagtap, A Clark, S Kolathaya",
    "venue": "2024 IEEE 63rd Conference on Decision and Control (CDC), 4098-4104, 2024",
    "year": 2024,
-   "citations": 43,
+   "citations": 44,
    "id": "k_IJM867U9cC"
   },
   {
@@ -742,7 +742,7 @@
    "authors": "N Saxena, S Gorantla, P Jagtap",
    "venue": "IEEE Robotics and Automation Letters 9 (2), 1373-1379, 2023",
    "year": 2023,
-   "citations": 21,
+   "citations": 22,
    "id": "j3f4tGmQtD8C"
   },
   {
@@ -870,7 +870,7 @@
    "authors": "P Jagtap, S Soudjani, M Zamani",
    "venue": "IEEE Transactions on Automatic Control 66 (7), 3097-3110, 2020",
    "year": 2020,
-   "citations": 229,
+   "citations": 230,
    "id": "5nxA0vEk-isC"
   },
   {
@@ -894,7 +894,7 @@
    "authors": "P Ashok, M Jackermeier, P Jagtap, J Křetínský, M Weininger, M Zamani",
    "venue": "Proceedings of the 23rd international conference on hybrid systems …, 2020",
    "year": 2020,
-   "citations": 52,
+   "citations": 51,
    "id": "3fE2CSJIrl8C"
   },
   {
@@ -942,7 +942,7 @@
    "authors": "M Anand, P Jagtap, M Zamani",
    "venue": "2019 IEEE 58th Conference on Decision and Control (CDC), 4373-4378, 2019",
    "year": 2019,
-   "citations": 21,
+   "citations": 22,
    "id": "kNdYIx-mwKoC"
   },
   {
@@ -1014,7 +1014,7 @@
    "authors": "S Mane, P Jagtap, F Kazi, NM Singh",
    "venue": "2016 Indian control conference (ICC), 66-71, 2016",
    "year": 2016,
-   "citations": 16,
+   "citations": 17,
    "id": "UeHWp8X0CEIC"
   },
   {
