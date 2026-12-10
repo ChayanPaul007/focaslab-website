@@ -1,11 +1,11 @@
 {
  "source": "Google Scholar (via SerpAPI)",
  "scholar_id": "Szd98jUAAAAJ",
- "updated": "2026-12-07T11:43:29Z",
+ "updated": "2026-12-10T16:57:49Z",
  "profile": {
   "name": "Pushpak Jagtap",
-  "citations": 1733,
-  "h_index": 22,
+  "citations": 1734,
+  "h_index": 23,
   "i10_index": 41
  },
  "items": [
@@ -64,14 +64,6 @@
    "year": 2026,
    "citations": 0,
    "id": "bnK-pcrLprsC"
-  },
-  {
-   "title": "Stochastic neural control barrier functions",
-   "authors": "H Zhang, M Tayal, J Cox, P Jagtap, S Kolathaya, A Clark",
-   "venue": "IEEE Transactions on Automatic Control, 2026",
-   "year": 2026,
-   "citations": 9,
-   "id": "rO6llkc54NcC"
   },
   {
    "title": "Compositional Approximately Bisimilar Abstractions of Stochastic Interconnected Systems",
@@ -168,14 +160,6 @@
    "year": 2026,
    "citations": 1,
    "id": "sSrBHYA8nusC"
-  },
-  {
-   "title": "Beyond the Teacher: Leveraging Mixed-Skill Demonstrations for Robust Imitation Learning",
-   "authors": "S Saharsh, S Sonkar, P Jagtap, R Prakash",
-   "venue": "2026 IEEE International Conference on Robotics and Automation (ICRA), 14393 …, 2026",
-   "year": 2026,
-   "citations": 0,
-   "id": "pyW8ca7W8N0C"
   },
   {
    "title": "Glycemic Safety Tube: A Provably Safe Control Framework for Artificial Pancreas Systems under Parametric Uncertainty",
@@ -430,7 +414,7 @@
    "authors": "MS Juvvi, TD Kurne, S Kolathaya, P Jagtap",
    "venue": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems …, 2025",
    "year": 2025,
-   "citations": 4,
+   "citations": 3,
    "id": "fPk4N6BV_jEC"
   },
   {
@@ -504,6 +488,14 @@
    "year": 2025,
    "citations": 1,
    "id": "zA6iFVUQeVQC"
+  },
+  {
+   "title": "Stochastic neural control barrier functions",
+   "authors": "H Zhang, M Tayal, J Cox, P Jagtap, S Kolathaya, A Clark",
+   "venue": "arXiv preprint arXiv:2506.21697, 2025",
+   "year": 2025,
+   "citations": 9,
+   "id": "rO6llkc54NcC"
   },
   {
    "title": "Quantification of Sim2Real Gap via Neural Simulation Gap Function",
@@ -742,7 +734,7 @@
    "authors": "N Saxena, S Gorantla, P Jagtap",
    "venue": "IEEE Robotics and Automation Letters 9 (2), 1373-1379, 2023",
    "year": 2023,
-   "citations": 22,
+   "citations": 23,
    "id": "j3f4tGmQtD8C"
   },
   {
@@ -870,7 +862,7 @@
    "authors": "P Jagtap, S Soudjani, M Zamani",
    "venue": "IEEE Transactions on Automatic Control 66 (7), 3097-3110, 2020",
    "year": 2020,
-   "citations": 230,
+   "citations": 231,
    "id": "5nxA0vEk-isC"
   },
   {
@@ -1072,6 +1064,14 @@
    "year": null,
    "citations": 0,
    "id": "4fKUyHm3Qg0C"
+  },
+  {
+   "title": "Beyond the Teacher: Leveraging Mixed-Skill Demonstrations for Robust Imitation Learning",
+   "authors": "S Saharsh, S Sonkar, P Jagtap, R Prakash",
+   "venue": "Workshop on Making Sense of Data in Robotics: Composition, Curation, and …, 0",
+   "year": null,
+   "citations": 0,
+   "id": "pyW8ca7W8N0C"
   }
  ]
 }
