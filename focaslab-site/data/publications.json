@@ -1,10 +1,10 @@
 {
  "source": "Google Scholar (via SerpAPI)",
  "scholar_id": "Szd98jUAAAAJ",
- "updated": "2026-12-10T16:57:49Z",
+ "updated": "2026-12-14T17:37:04Z",
  "profile": {
   "name": "Pushpak Jagtap",
-  "citations": 1734,
+  "citations": 1739,
   "h_index": 23,
   "i10_index": 41
  },
@@ -26,6 +26,14 @@
    "id": "V3AGJWp-ZtQC"
   },
   {
+   "title": "Transferring Controller from Math to Real World Systems: A Formal Control Theoretic Approach",
+   "authors": "P Sangeerth, BS Dey, P Jagtap",
+   "venue": "IEEE Robotics and Automation Letters, 2026",
+   "year": 2026,
+   "citations": 1,
+   "id": "XiVPGOgt02cC"
+  },
+  {
    "title": "Velocity-Free Funnel Control of Euler-Lagrange Systems: An Artificial-Delay Approach",
    "authors": "CK Paul, P Jagtap",
    "venue": "arXiv preprint arXiv:2611.16707, 2026",
@@ -42,14 +50,6 @@
    "id": "olpn-zPbct0C"
   },
   {
-   "title": "Transferring Controller from Math to Real World Systems: A Formal Control Theoretic Approach",
-   "authors": "P Sangeerth, BS Dey, P Jagtap",
-   "venue": "arXiv preprint arXiv:2611.04163, 2026",
-   "year": 2026,
-   "citations": 1,
-   "id": "XiVPGOgt02cC"
-  },
-  {
    "title": "Spatiotemporal Tubes for Probabilistic Temporal Reach–Avoid–Stay task in uncertain dynamic environment",
    "authors": "S Upadhyay, R Das, P Jagtap",
    "venue": "Nonlinear Analysis: Hybrid Systems 62, 101800, 2026",
@@ -64,6 +64,14 @@
    "year": 2026,
    "citations": 0,
    "id": "bnK-pcrLprsC"
+  },
+  {
+   "title": "Stochastic neural control barrier functions",
+   "authors": "H Zhang, M Tayal, J Cox, P Jagtap, S Kolathaya, A Clark",
+   "venue": "IEEE Transactions on Automatic Control, 2026",
+   "year": 2026,
+   "citations": 9,
+   "id": "rO6llkc54NcC"
   },
   {
    "title": "Compositional Approximately Bisimilar Abstractions of Stochastic Interconnected Systems",
@@ -118,7 +126,7 @@
    "authors": "S Saharsh, V Talnikar, P Jagtap",
    "venue": "IEEE Robotics and Automation Letters, 2026",
    "year": 2026,
-   "citations": 0,
+   "citations": 1,
    "id": "fQNAKQ3IYiAC"
   },
   {
@@ -160,6 +168,14 @@
    "year": 2026,
    "citations": 1,
    "id": "sSrBHYA8nusC"
+  },
+  {
+   "title": "Beyond the Teacher: Leveraging Mixed-Skill Demonstrations for Robust Imitation Learning",
+   "authors": "S Saharsh, S Sonkar, P Jagtap, R Prakash",
+   "venue": "2026 IEEE International Conference on Robotics and Automation (ICRA), 14393 …, 2026",
+   "year": 2026,
+   "citations": 0,
+   "id": "pyW8ca7W8N0C"
   },
   {
    "title": "Glycemic Safety Tube: A Provably Safe Control Framework for Artificial Pancreas Systems under Parametric Uncertainty",
@@ -214,7 +230,7 @@
    "authors": "M Tayal, BG Goswami, K Rajgopal, R Singh, MT Rao, J Keshavan, ...",
    "venue": "IEEE Transactions on Control Systems Technology, 2026",
    "year": 2026,
-   "citations": 40,
+   "citations": 41,
    "id": "isC4tDSrTZIC"
   },
   {
@@ -414,7 +430,7 @@
    "authors": "MS Juvvi, TD Kurne, S Kolathaya, P Jagtap",
    "venue": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems …, 2025",
    "year": 2025,
-   "citations": 3,
+   "citations": 4,
    "id": "fPk4N6BV_jEC"
   },
   {
@@ -488,14 +504,6 @@
    "year": 2025,
    "citations": 1,
    "id": "zA6iFVUQeVQC"
-  },
-  {
-   "title": "Stochastic neural control barrier functions",
-   "authors": "H Zhang, M Tayal, J Cox, P Jagtap, S Kolathaya, A Clark",
-   "venue": "arXiv preprint arXiv:2506.21697, 2025",
-   "year": 2025,
-   "citations": 9,
-   "id": "rO6llkc54NcC"
   },
   {
    "title": "Quantification of Sim2Real Gap via Neural Simulation Gap Function",
@@ -790,7 +798,7 @@
    "authors": "PK Mishra, P Jagtap",
    "venue": "IEEE Control Systems Letters 7, 1261-1266, 2023",
    "year": 2023,
-   "citations": 42,
+   "citations": 43,
    "id": "9ZlFYXVOiuMC"
   },
   {
@@ -854,7 +862,7 @@
    "authors": "P Jagtap, GJ Pappas, M Zamani",
    "venue": "2020 59th IEEE Conference on Decision and Control (CDC), 3699-3704, 2020",
    "year": 2020,
-   "citations": 179,
+   "citations": 180,
    "id": "YOwf2qJgpHMC"
   },
   {
@@ -1064,14 +1072,6 @@
    "year": null,
    "citations": 0,
    "id": "4fKUyHm3Qg0C"
-  },
-  {
-   "title": "Beyond the Teacher: Leveraging Mixed-Skill Demonstrations for Robust Imitation Learning",
-   "authors": "S Saharsh, S Sonkar, P Jagtap, R Prakash",
-   "venue": "Workshop on Making Sense of Data in Robotics: Composition, Curation, and …, 0",
-   "year": null,
-   "citations": 0,
-   "id": "pyW8ca7W8N0C"
   }
  ]
 }
