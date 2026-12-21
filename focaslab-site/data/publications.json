@@ -1,10 +1,10 @@
 {
  "source": "Google Scholar (via SerpAPI)",
  "scholar_id": "Szd98jUAAAAJ",
- "updated": "2026-12-17T08:33:50Z",
+ "updated": "2026-12-21T09:04:39Z",
  "profile": {
   "name": "Pushpak Jagtap",
-  "citations": 1739,
+  "citations": 1752,
   "h_index": 23,
   "i10_index": 41
  },
@@ -230,7 +230,7 @@
    "authors": "M Tayal, BG Goswami, K Rajgopal, R Singh, MT Rao, J Keshavan, ...",
    "venue": "IEEE Transactions on Control Systems Technology, 2026",
    "year": 2026,
-   "citations": 41,
+   "citations": 42,
    "id": "isC4tDSrTZIC"
   },
   {
@@ -406,7 +406,7 @@
    "authors": "A Basu, R Das, P Jagtap",
    "venue": "IEEE Transactions on Control of Network Systems, 2025",
    "year": 2025,
-   "citations": 2,
+   "citations": 3,
    "id": "abG-DnoFyZgC"
   },
   {
@@ -414,7 +414,7 @@
    "authors": "A Saoud, P Jagtap, S Soudjani",
    "venue": "IEEE Transactions on Automatic Control, 2025",
    "year": 2025,
-   "citations": 14,
+   "citations": 15,
    "id": "maZDTaKrznsC"
   },
   {
@@ -598,7 +598,7 @@
    "authors": "PK Mishra, P Jagtap",
    "venue": "IEEE Transactions on Automatic Control 70 (5), 3417-3424, 2024",
    "year": 2024,
-   "citations": 13,
+   "citations": 15,
    "id": "hFOr9nPyWt4C"
   },
   {
@@ -630,7 +630,7 @@
    "authors": "A Agarwal, R Agrawal, M Tayal, P Jagtap, S Kolathaya",
    "venue": "arXiv preprint arXiv:2407.19335, 2024",
    "year": 2024,
-   "citations": 4,
+   "citations": 5,
    "id": "YFjsv_pBGBYC"
   },
   {
@@ -718,7 +718,7 @@
    "authors": "A Saoud, P Jagtap, S Soudjani",
    "venue": "2023 62nd IEEE Conference on Decision and Control (CDC), 2066-2071, 2023",
    "year": 2023,
-   "citations": 10,
+   "citations": 11,
    "id": "bEWYMUwI8FkC"
   },
   {
@@ -798,7 +798,7 @@
    "authors": "PK Mishra, P Jagtap",
    "venue": "IEEE Control Systems Letters 7, 1261-1266, 2023",
    "year": 2023,
-   "citations": 43,
+   "citations": 44,
    "id": "9ZlFYXVOiuMC"
   },
   {
@@ -838,7 +838,7 @@
    "authors": "P Jagtap, DV Dimarogonas",
    "venue": "2021 60th IEEE Conference on Decision and Control (CDC), 1911-1916, 2021",
    "year": 2021,
-   "citations": 10,
+   "citations": 11,
    "id": "4DMP91E08xMC"
   },
   {
@@ -862,7 +862,7 @@
    "authors": "P Jagtap, GJ Pappas, M Zamani",
    "venue": "2020 59th IEEE Conference on Decision and Control (CDC), 3699-3704, 2020",
    "year": 2020,
-   "citations": 180,
+   "citations": 182,
    "id": "YOwf2qJgpHMC"
   },
   {
@@ -870,7 +870,7 @@
    "authors": "P Jagtap, S Soudjani, M Zamani",
    "venue": "IEEE Transactions on Automatic Control 66 (7), 3097-3110, 2020",
    "year": 2020,
-   "citations": 231,
+   "citations": 232,
    "id": "5nxA0vEk-isC"
   },
   {
@@ -1038,7 +1038,7 @@
    "authors": "P Jagtap, P Raut, GN Pillai, F Kazi, NM Singh",
    "venue": "2015 International Conference on Industrial Instrumentation and Control …, 2015",
    "year": 2015,
-   "citations": 14,
+   "citations": 15,
    "id": "9yKSN-GCB0IC"
   },
   {
