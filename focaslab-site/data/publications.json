@@ -1,10 +1,10 @@
 {
  "source": "Google Scholar (via SerpAPI)",
  "scholar_id": "Szd98jUAAAAJ",
- "updated": "2026-12-21T09:04:39Z",
+ "updated": "2026-12-24T08:58:17Z",
  "profile": {
   "name": "Pushpak Jagtap",
-  "citations": 1752,
+  "citations": 1765,
   "h_index": 23,
   "i10_index": 41
  },
@@ -262,7 +262,7 @@
    "authors": "R Gopika, S Sawarkar, V Resmi, RR Warier, P Jagtap, SC Dhongdi",
    "venue": "IEEE Access, 2026",
    "year": 2026,
-   "citations": 0,
+   "citations": 1,
    "id": "OU6Ihb5iCvQC"
   },
   {
@@ -654,7 +654,7 @@
    "authors": "R Das, P Jagtap",
    "venue": "IEEE Control Systems Letters 8, 946-951, 2024",
    "year": 2024,
-   "citations": 29,
+   "citations": 30,
    "id": "JV2RwH3_ST0C"
   },
   {
@@ -774,7 +774,7 @@
    "authors": "L Bansal, SP Dubagunta, M Chetlur, P Jagtap, A Ganapathiraju",
    "venue": "arXiv preprint arXiv:2305.12540, 2023",
    "year": 2023,
-   "citations": 6,
+   "citations": 7,
    "id": "e5wmG9Sq2KIC"
   },
   {
@@ -790,7 +790,7 @@
    "authors": "A Nejati, A Lavaei, P Jagtap, S Soudjani, M Zamani",
    "venue": "IEEE Transactions on Automatic Control 68 (5), 3011-3024, 2023",
    "year": 2023,
-   "citations": 71,
+   "citations": 72,
    "id": "ZeXyd9-uunAC"
   },
   {
@@ -822,7 +822,7 @@
    "authors": "S Gorantla, J Chatrola, J Bhagiya, A Saoud, P Jagtap",
    "venue": "2022 Eighth Indian Control Conference (ICC), 188-193, 2022",
    "year": 2022,
-   "citations": 4,
+   "citations": 5,
    "id": "mVmsd5A6BfQC"
   },
   {
@@ -830,7 +830,7 @@
    "authors": "S Liu, A Saoud, P Jagtap, DV Dimarogonas, M Zamani",
    "venue": "2022 IEEE 61st Conference on Decision and Control (CDC), 2184-2189, 2022",
    "year": 2022,
-   "citations": 34,
+   "citations": 35,
    "id": "Wp0gIr-vW9MC"
   },
   {
@@ -862,7 +862,7 @@
    "authors": "P Jagtap, GJ Pappas, M Zamani",
    "venue": "2020 59th IEEE Conference on Decision and Control (CDC), 3699-3704, 2020",
    "year": 2020,
-   "citations": 182,
+   "citations": 183,
    "id": "YOwf2qJgpHMC"
   },
   {
@@ -870,7 +870,7 @@
    "authors": "P Jagtap, S Soudjani, M Zamani",
    "venue": "IEEE Transactions on Automatic Control 66 (7), 3097-3110, 2020",
    "year": 2020,
-   "citations": 232,
+   "citations": 235,
    "id": "5nxA0vEk-isC"
   },
   {
@@ -894,7 +894,7 @@
    "authors": "P Ashok, M Jackermeier, P Jagtap, J Křetínský, M Weininger, M Zamani",
    "venue": "Proceedings of the 23rd international conference on hybrid systems …, 2020",
    "year": 2020,
-   "citations": 51,
+   "citations": 52,
    "id": "3fE2CSJIrl8C"
   },
   {
@@ -902,7 +902,7 @@
    "authors": "P Jagtap, A Swikir, M Zamani",
    "venue": "Proceedings of the 23rd International Conference on Hybrid Systems …, 2020",
    "year": 2020,
-   "citations": 48,
+   "citations": 49,
    "id": "8k81kl-MbHgC"
   },
   {
@@ -950,7 +950,7 @@
    "authors": "P Jagtap, S Soudjani, M Zamani",
    "venue": "International Symposium on Automated Technology for Verification and …, 2018",
    "year": 2018,
-   "citations": 71,
+   "citations": 72,
    "id": "Se3iqnhoufwC"
   },
   {
