@@ -2,6 +2,11 @@
  "channel": "UC-M-WAAge3C6cv_aCga9N2Q",
  "items": [
   {
+   "id": "hBAsAopkTe8",
+   "title": "Guaranteed Transfer of Tabular Q-Learning Policies to Continuous Spaces under Incremental Stability",
+   "date": "2026-12-27"
+  },
+  {
    "id": "NvjkIZxtnPM",
    "title": "Transferring Controllers from Math to Real-World Systems : A Formal Control-Theoretic Approach",
    "date": "2026-11-04"
@@ -70,11 +75,6 @@
    "id": "hGDgXXnWLG4",
    "title": "Reachability based Control Barrier Function only Formation Tracking with Safety Guarantees",
    "date": "2025-10-24"
-  },
-  {
-   "id": "oDo6Qs9vw7s",
-   "title": "Incorporating Social Awareness into Control of Unknown Multi-Agent Systems: A Real-Time STT Approach",
-   "date": "2025-10-20"
   }
  ]
 }
